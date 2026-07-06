@@ -1,0 +1,1 @@
+git remote add origin https://proolya@github.com/proolya/test_1.git
